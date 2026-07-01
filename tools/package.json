@@ -1,0 +1,10 @@
+{
+  "name": "pnpm-eval-tools",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pinned tooling for the pnpm-vs-npm VS Code layout evaluation (standalone pnpm + yaml parser).",
+  "dependencies": {
+    "pnpm": "latest",
+    "js-yaml": "^4.1.0"
+  }
+}

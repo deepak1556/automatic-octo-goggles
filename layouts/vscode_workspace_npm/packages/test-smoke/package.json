@@ -1,0 +1,16 @@
+{
+  "name": "@eval/test-smoke",
+  "version": "0.1.0",
+  "license": "MIT",
+  "main": "./src/main.js",
+  "dependencies": {
+    "ncp": "^2.0.0",
+    "node-fetch": "^2.6.7"
+  },
+  "devDependencies": {
+    "@types/ncp": "2.0.1",
+    "@types/node": "24.x",
+    "@types/node-fetch": "^2.5.10",
+    "npm-run-all2": "^8.0.4"
+  }
+}

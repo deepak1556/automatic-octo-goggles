@@ -1,0 +1,2036 @@
+{
+  "layout": "vscode_current_npm",
+  "pm": "npm",
+  "mode": "current",
+  "subset": "ALL",
+  "startedAt": "2026-07-01T11:03:46.754Z",
+  "scenarios": {
+    "cold": {
+      "wallSec": 104.05,
+      "cpuSec": 191.56,
+      "nmMiB": 5626.2,
+      "files": 242859,
+      "dfDeltaMiB": 5703.9,
+      "fails": 0,
+      "failSample": [],
+      "per": [
+        {
+          "dir": "root",
+          "exit": 0,
+          "wallMs": 38433,
+          "cpuSec": 79.92,
+          "nmKiB": 1454180,
+          "files": 45168,
+          "natives": 12
+        },
+        {
+          "dir": "build",
+          "exit": 0,
+          "wallMs": 3012,
+          "cpuSec": 6.54,
+          "nmKiB": 280704,
+          "files": 23091,
+          "natives": 0
+        },
+        {
+          "dir": "build/rspack",
+          "exit": 0,
+          "wallMs": 1092,
+          "cpuSec": 2.2,
+          "nmKiB": 87672,
+          "files": 6842,
+          "natives": 0
+        },
+        {
+          "dir": "build/vite",
+          "exit": 0,
+          "wallMs": 453,
+          "cpuSec": 0.69,
+          "nmKiB": 42436,
+          "files": 847,
+          "natives": 0
+        },
+        {
+          "dir": "extensions",
+          "exit": 0,
+          "wallMs": 390,
+          "cpuSec": 0.5,
+          "nmKiB": 36368,
+          "files": 348,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/configuration-editing",
+          "exit": 0,
+          "wallMs": 294,
+          "cpuSec": 0.39,
+          "nmKiB": 10248,
+          "files": 453,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/copilot",
+          "exit": 0,
+          "wallMs": 10659,
+          "cpuSec": 23.18,
+          "nmKiB": 1235056,
+          "files": 80133,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/css-language-features",
+          "exit": 0,
+          "wallMs": 477,
+          "cpuSec": 0.43,
+          "nmKiB": 6500,
+          "files": 571,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/css-language-features/server",
+          "exit": 0,
+          "wallMs": 274,
+          "cpuSec": 0.37,
+          "nmKiB": 7516,
+          "files": 456,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/debug-auto-launch",
+          "exit": 0,
+          "wallMs": 248,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/debug-server-ready",
+          "exit": 0,
+          "wallMs": 246,
+          "cpuSec": 0.26,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/emmet",
+          "exit": 0,
+          "wallMs": 1284,
+          "cpuSec": 2.32,
+          "nmKiB": 5972,
+          "files": 437,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/extension-editing",
+          "exit": 0,
+          "wallMs": 287,
+          "cpuSec": 0.38,
+          "nmKiB": 5812,
+          "files": 459,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/git",
+          "exit": 0,
+          "wallMs": 591,
+          "cpuSec": 0.87,
+          "nmKiB": 106452,
+          "files": 1265,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/git-base",
+          "exit": 0,
+          "wallMs": 234,
+          "cpuSec": 0.26,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/github",
+          "exit": 0,
+          "wallMs": 721,
+          "cpuSec": 1.14,
+          "nmKiB": 139940,
+          "files": 1921,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/github-authentication",
+          "exit": 0,
+          "wallMs": 623,
+          "cpuSec": 0.99,
+          "nmKiB": 106316,
+          "files": 1422,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/grunt",
+          "exit": 0,
+          "wallMs": 243,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/gulp",
+          "exit": 0,
+          "wallMs": 249,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/html-language-features",
+          "exit": 0,
+          "wallMs": 663,
+          "cpuSec": 1.02,
+          "nmKiB": 107568,
+          "files": 1420,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/html-language-features/server",
+          "exit": 0,
+          "wallMs": 315,
+          "cpuSec": 0.4,
+          "nmKiB": 8612,
+          "files": 508,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/ipynb",
+          "exit": 0,
+          "wallMs": 248,
+          "cpuSec": 0.3,
+          "nmKiB": 3664,
+          "files": 253,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/jake",
+          "exit": 0,
+          "wallMs": 240,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/json-language-features",
+          "exit": 0,
+          "wallMs": 614,
+          "cpuSec": 0.97,
+          "nmKiB": 107392,
+          "files": 1412,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/json-language-features/server",
+          "exit": 0,
+          "wallMs": 295,
+          "cpuSec": 0.41,
+          "nmKiB": 5788,
+          "files": 467,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/markdown-language-features",
+          "exit": 0,
+          "wallMs": 1988,
+          "cpuSec": 4.14,
+          "nmKiB": 273004,
+          "files": 13257,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/markdown-math",
+          "exit": 0,
+          "wallMs": 325,
+          "cpuSec": 0.36,
+          "nmKiB": 4588,
+          "files": 268,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/media-preview",
+          "exit": 0,
+          "wallMs": 937,
+          "cpuSec": 1.14,
+          "nmKiB": 104152,
+          "files": 1006,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/merge-conflict",
+          "exit": 0,
+          "wallMs": 620,
+          "cpuSec": 0.85,
+          "nmKiB": 103944,
+          "files": 986,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/mermaid-markdown-features",
+          "exit": 0,
+          "wallMs": 4014,
+          "cpuSec": 6.95,
+          "nmKiB": 368100,
+          "files": 25299,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/microsoft-authentication",
+          "exit": 0,
+          "wallMs": 983,
+          "cpuSec": 1.61,
+          "nmKiB": 143420,
+          "files": 3504,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/notebook-renderers",
+          "exit": 0,
+          "wallMs": 509,
+          "cpuSec": 0.91,
+          "nmKiB": 26996,
+          "files": 2373,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/npm",
+          "exit": 0,
+          "wallMs": 292,
+          "cpuSec": 0.39,
+          "nmKiB": 5280,
+          "files": 503,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/php-language-features",
+          "exit": 0,
+          "wallMs": 244,
+          "cpuSec": 0.28,
+          "nmKiB": 2944,
+          "files": 162,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/references-view",
+          "exit": 0,
+          "wallMs": 252,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/search-result",
+          "exit": 0,
+          "wallMs": 262,
+          "cpuSec": 0.3,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/simple-browser",
+          "exit": 0,
+          "wallMs": 655,
+          "cpuSec": 0.97,
+          "nmKiB": 106808,
+          "files": 1503,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/tunnel-forwarding",
+          "exit": 0,
+          "wallMs": 246,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/terminal-suggest",
+          "exit": 0,
+          "wallMs": 247,
+          "cpuSec": 0.26,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/typescript-language-features",
+          "exit": 0,
+          "wallMs": 694,
+          "cpuSec": 0.99,
+          "nmKiB": 107184,
+          "files": 1254,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-api-tests",
+          "exit": 0,
+          "wallMs": 290,
+          "cpuSec": 0.39,
+          "nmKiB": 5972,
+          "files": 430,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-colorize-tests",
+          "exit": 0,
+          "wallMs": 285,
+          "cpuSec": 0.29,
+          "nmKiB": 3104,
+          "files": 160,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-colorize-perf-tests",
+          "exit": 0,
+          "wallMs": 255,
+          "cpuSec": 0.28,
+          "nmKiB": 3104,
+          "files": 160,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-test-resolver",
+          "exit": 0,
+          "wallMs": 254,
+          "cpuSec": 0.28,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "remote",
+          "exit": 0,
+          "wallMs": 24199,
+          "cpuSec": 38.83,
+          "nmKiB": 487816,
+          "files": 5870,
+          "natives": 8
+        },
+        {
+          "dir": "remote/web",
+          "exit": 0,
+          "wallMs": 631,
+          "cpuSec": 1.04,
+          "nmKiB": 79684,
+          "files": 2003,
+          "natives": 0
+        },
+        {
+          "dir": "test/automation",
+          "exit": 0,
+          "wallMs": 390,
+          "cpuSec": 0.64,
+          "nmKiB": 10804,
+          "files": 1309,
+          "natives": 0
+        },
+        {
+          "dir": "test/integration/browser",
+          "exit": 0,
+          "wallMs": 274,
+          "cpuSec": 0.33,
+          "nmKiB": 3560,
+          "files": 267,
+          "natives": 0
+        },
+        {
+          "dir": "test/monaco",
+          "exit": 0,
+          "wallMs": 908,
+          "cpuSec": 2.03,
+          "nmKiB": 53652,
+          "files": 7392,
+          "natives": 0
+        },
+        {
+          "dir": "test/smoke",
+          "exit": 0,
+          "wallMs": 326,
+          "cpuSec": 0.47,
+          "nmKiB": 6092,
+          "files": 821,
+          "natives": 0
+        },
+        {
+          "dir": "test/mcp",
+          "exit": 0,
+          "wallMs": 669,
+          "cpuSec": 1.38,
+          "nmKiB": 28420,
+          "files": 4484,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-selfhost-import-aid",
+          "exit": 0,
+          "wallMs": 304,
+          "cpuSec": 0.33,
+          "nmKiB": 21648,
+          "files": 141,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-selfhost-test-provider",
+          "exit": 0,
+          "wallMs": 268,
+          "cpuSec": 0.35,
+          "nmKiB": 4240,
+          "files": 377,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-extras",
+          "exit": 0,
+          "wallMs": 228,
+          "cpuSec": 0.23,
+          "nmKiB": 0,
+          "files": 0,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-pr-pinger",
+          "exit": 0,
+          "wallMs": 312,
+          "cpuSec": 0.38,
+          "nmKiB": 16964,
+          "files": 350,
+          "natives": 0
+        }
+      ]
+    },
+    "warm": {
+      "wallSec": 15.03,
+      "cpuSec": 16.04,
+      "nmMiB": 5610.5,
+      "files": 242859,
+      "dfDeltaMiB": null,
+      "fails": 0,
+      "failSample": [],
+      "per": [
+        {
+          "dir": "root",
+          "exit": 0,
+          "wallMs": 1254,
+          "cpuSec": 1.52,
+          "nmKiB": 1438116,
+          "files": 45168,
+          "natives": 12
+        },
+        {
+          "dir": "build",
+          "exit": 0,
+          "wallMs": 429,
+          "cpuSec": 0.52,
+          "nmKiB": 280704,
+          "files": 23091,
+          "natives": 0
+        },
+        {
+          "dir": "build/rspack",
+          "exit": 0,
+          "wallMs": 323,
+          "cpuSec": 0.37,
+          "nmKiB": 87672,
+          "files": 6842,
+          "natives": 0
+        },
+        {
+          "dir": "build/vite",
+          "exit": 0,
+          "wallMs": 237,
+          "cpuSec": 0.25,
+          "nmKiB": 42436,
+          "files": 847,
+          "natives": 0
+        },
+        {
+          "dir": "extensions",
+          "exit": 0,
+          "wallMs": 225,
+          "cpuSec": 0.24,
+          "nmKiB": 36368,
+          "files": 348,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/configuration-editing",
+          "exit": 0,
+          "wallMs": 230,
+          "cpuSec": 0.24,
+          "nmKiB": 10248,
+          "files": 453,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/copilot",
+          "exit": 0,
+          "wallMs": 823,
+          "cpuSec": 1.02,
+          "nmKiB": 1235064,
+          "files": 80133,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/css-language-features",
+          "exit": 0,
+          "wallMs": 215,
+          "cpuSec": 0.22,
+          "nmKiB": 6500,
+          "files": 571,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/css-language-features/server",
+          "exit": 0,
+          "wallMs": 215,
+          "cpuSec": 0.22,
+          "nmKiB": 7516,
+          "files": 456,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/debug-auto-launch",
+          "exit": 0,
+          "wallMs": 211,
+          "cpuSec": 0.21,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/debug-server-ready",
+          "exit": 0,
+          "wallMs": 216,
+          "cpuSec": 0.22,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/emmet",
+          "exit": 0,
+          "wallMs": 241,
+          "cpuSec": 0.24,
+          "nmKiB": 5972,
+          "files": 437,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/extension-editing",
+          "exit": 0,
+          "wallMs": 231,
+          "cpuSec": 0.23,
+          "nmKiB": 5812,
+          "files": 459,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/git",
+          "exit": 0,
+          "wallMs": 228,
+          "cpuSec": 0.24,
+          "nmKiB": 106452,
+          "files": 1265,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/git-base",
+          "exit": 0,
+          "wallMs": 208,
+          "cpuSec": 0.21,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/github",
+          "exit": 0,
+          "wallMs": 232,
+          "cpuSec": 0.24,
+          "nmKiB": 139940,
+          "files": 1921,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/github-authentication",
+          "exit": 0,
+          "wallMs": 227,
+          "cpuSec": 0.24,
+          "nmKiB": 106316,
+          "files": 1422,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/grunt",
+          "exit": 0,
+          "wallMs": 231,
+          "cpuSec": 0.24,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/gulp",
+          "exit": 0,
+          "wallMs": 208,
+          "cpuSec": 0.22,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/html-language-features",
+          "exit": 0,
+          "wallMs": 226,
+          "cpuSec": 0.23,
+          "nmKiB": 107568,
+          "files": 1420,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/html-language-features/server",
+          "exit": 0,
+          "wallMs": 219,
+          "cpuSec": 0.23,
+          "nmKiB": 8612,
+          "files": 508,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/ipynb",
+          "exit": 0,
+          "wallMs": 233,
+          "cpuSec": 0.24,
+          "nmKiB": 3664,
+          "files": 253,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/jake",
+          "exit": 0,
+          "wallMs": 230,
+          "cpuSec": 0.22,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/json-language-features",
+          "exit": 0,
+          "wallMs": 248,
+          "cpuSec": 0.25,
+          "nmKiB": 107392,
+          "files": 1412,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/json-language-features/server",
+          "exit": 0,
+          "wallMs": 297,
+          "cpuSec": 0.27,
+          "nmKiB": 5788,
+          "files": 467,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/markdown-language-features",
+          "exit": 0,
+          "wallMs": 370,
+          "cpuSec": 0.36,
+          "nmKiB": 273004,
+          "files": 13257,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/markdown-math",
+          "exit": 0,
+          "wallMs": 250,
+          "cpuSec": 0.25,
+          "nmKiB": 4588,
+          "files": 268,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/media-preview",
+          "exit": 0,
+          "wallMs": 277,
+          "cpuSec": 0.26,
+          "nmKiB": 104152,
+          "files": 1006,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/merge-conflict",
+          "exit": 0,
+          "wallMs": 223,
+          "cpuSec": 0.23,
+          "nmKiB": 103944,
+          "files": 986,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/mermaid-markdown-features",
+          "exit": 0,
+          "wallMs": 324,
+          "cpuSec": 0.38,
+          "nmKiB": 368100,
+          "files": 25299,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/microsoft-authentication",
+          "exit": 0,
+          "wallMs": 263,
+          "cpuSec": 0.28,
+          "nmKiB": 143420,
+          "files": 3504,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/notebook-renderers",
+          "exit": 0,
+          "wallMs": 237,
+          "cpuSec": 0.25,
+          "nmKiB": 26996,
+          "files": 2373,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/npm",
+          "exit": 0,
+          "wallMs": 232,
+          "cpuSec": 0.23,
+          "nmKiB": 5280,
+          "files": 503,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/php-language-features",
+          "exit": 0,
+          "wallMs": 211,
+          "cpuSec": 0.22,
+          "nmKiB": 2944,
+          "files": 162,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/references-view",
+          "exit": 0,
+          "wallMs": 238,
+          "cpuSec": 0.24,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/search-result",
+          "exit": 0,
+          "wallMs": 249,
+          "cpuSec": 0.23,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/simple-browser",
+          "exit": 0,
+          "wallMs": 228,
+          "cpuSec": 0.24,
+          "nmKiB": 106808,
+          "files": 1503,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/tunnel-forwarding",
+          "exit": 0,
+          "wallMs": 220,
+          "cpuSec": 0.23,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/terminal-suggest",
+          "exit": 0,
+          "wallMs": 221,
+          "cpuSec": 0.22,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/typescript-language-features",
+          "exit": 0,
+          "wallMs": 235,
+          "cpuSec": 0.24,
+          "nmKiB": 107184,
+          "files": 1254,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-api-tests",
+          "exit": 0,
+          "wallMs": 227,
+          "cpuSec": 0.24,
+          "nmKiB": 5972,
+          "files": 430,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-colorize-tests",
+          "exit": 0,
+          "wallMs": 224,
+          "cpuSec": 0.24,
+          "nmKiB": 3104,
+          "files": 160,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-colorize-perf-tests",
+          "exit": 0,
+          "wallMs": 223,
+          "cpuSec": 0.23,
+          "nmKiB": 3104,
+          "files": 160,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-test-resolver",
+          "exit": 0,
+          "wallMs": 219,
+          "cpuSec": 0.23,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "remote",
+          "exit": 0,
+          "wallMs": 304,
+          "cpuSec": 0.37,
+          "nmKiB": 487816,
+          "files": 5870,
+          "natives": 8
+        },
+        {
+          "dir": "remote/web",
+          "exit": 0,
+          "wallMs": 222,
+          "cpuSec": 0.23,
+          "nmKiB": 79684,
+          "files": 2003,
+          "natives": 0
+        },
+        {
+          "dir": "test/automation",
+          "exit": 0,
+          "wallMs": 241,
+          "cpuSec": 0.25,
+          "nmKiB": 10804,
+          "files": 1309,
+          "natives": 0
+        },
+        {
+          "dir": "test/integration/browser",
+          "exit": 0,
+          "wallMs": 220,
+          "cpuSec": 0.23,
+          "nmKiB": 3560,
+          "files": 267,
+          "natives": 0
+        },
+        {
+          "dir": "test/monaco",
+          "exit": 0,
+          "wallMs": 297,
+          "cpuSec": 0.33,
+          "nmKiB": 53652,
+          "files": 7392,
+          "natives": 0
+        },
+        {
+          "dir": "test/smoke",
+          "exit": 0,
+          "wallMs": 242,
+          "cpuSec": 0.26,
+          "nmKiB": 6092,
+          "files": 821,
+          "natives": 0
+        },
+        {
+          "dir": "test/mcp",
+          "exit": 0,
+          "wallMs": 289,
+          "cpuSec": 0.31,
+          "nmKiB": 28420,
+          "files": 4484,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-selfhost-import-aid",
+          "exit": 0,
+          "wallMs": 222,
+          "cpuSec": 0.23,
+          "nmKiB": 21648,
+          "files": 141,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-selfhost-test-provider",
+          "exit": 0,
+          "wallMs": 241,
+          "cpuSec": 0.25,
+          "nmKiB": 4240,
+          "files": 377,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-extras",
+          "exit": 0,
+          "wallMs": 224,
+          "cpuSec": 0.22,
+          "nmKiB": 0,
+          "files": 0,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-pr-pinger",
+          "exit": 0,
+          "wallMs": 218,
+          "cpuSec": 0.23,
+          "nmKiB": 16964,
+          "files": 350,
+          "natives": 0
+        }
+      ]
+    },
+    "worktree2": {
+      "wallSec": 100.22,
+      "cpuSec": 181.04,
+      "nmMiB": 5623.3,
+      "files": 242859,
+      "dfDeltaMiB": 5722.6,
+      "fails": 0,
+      "failSample": [],
+      "per": [
+        {
+          "dir": "root",
+          "exit": 0,
+          "wallMs": 33134,
+          "cpuSec": 68.46,
+          "nmKiB": 1450780,
+          "files": 45168,
+          "natives": 12
+        },
+        {
+          "dir": "build",
+          "exit": 0,
+          "wallMs": 4008,
+          "cpuSec": 6.94,
+          "nmKiB": 281276,
+          "files": 23091,
+          "natives": 0
+        },
+        {
+          "dir": "build/rspack",
+          "exit": 0,
+          "wallMs": 1149,
+          "cpuSec": 2.21,
+          "nmKiB": 87672,
+          "files": 6842,
+          "natives": 0
+        },
+        {
+          "dir": "build/vite",
+          "exit": 0,
+          "wallMs": 507,
+          "cpuSec": 0.7,
+          "nmKiB": 42436,
+          "files": 847,
+          "natives": 0
+        },
+        {
+          "dir": "extensions",
+          "exit": 0,
+          "wallMs": 404,
+          "cpuSec": 0.49,
+          "nmKiB": 36368,
+          "files": 348,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/configuration-editing",
+          "exit": 0,
+          "wallMs": 301,
+          "cpuSec": 0.39,
+          "nmKiB": 10248,
+          "files": 453,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/copilot",
+          "exit": 0,
+          "wallMs": 10991,
+          "cpuSec": 23.2,
+          "nmKiB": 1235880,
+          "files": 80133,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/css-language-features",
+          "exit": 0,
+          "wallMs": 305,
+          "cpuSec": 0.43,
+          "nmKiB": 6500,
+          "files": 571,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/css-language-features/server",
+          "exit": 0,
+          "wallMs": 340,
+          "cpuSec": 0.4,
+          "nmKiB": 7516,
+          "files": 456,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/debug-auto-launch",
+          "exit": 0,
+          "wallMs": 247,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/debug-server-ready",
+          "exit": 0,
+          "wallMs": 241,
+          "cpuSec": 0.28,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/emmet",
+          "exit": 0,
+          "wallMs": 1308,
+          "cpuSec": 2.37,
+          "nmKiB": 5972,
+          "files": 437,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/extension-editing",
+          "exit": 0,
+          "wallMs": 296,
+          "cpuSec": 0.39,
+          "nmKiB": 5812,
+          "files": 459,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/git",
+          "exit": 0,
+          "wallMs": 654,
+          "cpuSec": 0.96,
+          "nmKiB": 106452,
+          "files": 1265,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/git-base",
+          "exit": 0,
+          "wallMs": 249,
+          "cpuSec": 0.29,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/github",
+          "exit": 0,
+          "wallMs": 980,
+          "cpuSec": 1.24,
+          "nmKiB": 139940,
+          "files": 1921,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/github-authentication",
+          "exit": 0,
+          "wallMs": 634,
+          "cpuSec": 0.92,
+          "nmKiB": 106316,
+          "files": 1422,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/grunt",
+          "exit": 0,
+          "wallMs": 306,
+          "cpuSec": 0.32,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/gulp",
+          "exit": 0,
+          "wallMs": 293,
+          "cpuSec": 0.31,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/html-language-features",
+          "exit": 0,
+          "wallMs": 641,
+          "cpuSec": 0.96,
+          "nmKiB": 107568,
+          "files": 1420,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/html-language-features/server",
+          "exit": 0,
+          "wallMs": 284,
+          "cpuSec": 0.4,
+          "nmKiB": 8612,
+          "files": 508,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/ipynb",
+          "exit": 0,
+          "wallMs": 256,
+          "cpuSec": 0.31,
+          "nmKiB": 3664,
+          "files": 253,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/jake",
+          "exit": 0,
+          "wallMs": 238,
+          "cpuSec": 0.26,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/json-language-features",
+          "exit": 0,
+          "wallMs": 647,
+          "cpuSec": 0.97,
+          "nmKiB": 107392,
+          "files": 1412,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/json-language-features/server",
+          "exit": 0,
+          "wallMs": 288,
+          "cpuSec": 0.37,
+          "nmKiB": 5788,
+          "files": 467,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/markdown-language-features",
+          "exit": 0,
+          "wallMs": 2300,
+          "cpuSec": 4.22,
+          "nmKiB": 273004,
+          "files": 13257,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/markdown-math",
+          "exit": 0,
+          "wallMs": 284,
+          "cpuSec": 0.32,
+          "nmKiB": 4588,
+          "files": 268,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/media-preview",
+          "exit": 0,
+          "wallMs": 799,
+          "cpuSec": 0.88,
+          "nmKiB": 104152,
+          "files": 1006,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/merge-conflict",
+          "exit": 0,
+          "wallMs": 635,
+          "cpuSec": 0.88,
+          "nmKiB": 103944,
+          "files": 986,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/mermaid-markdown-features",
+          "exit": 0,
+          "wallMs": 3387,
+          "cpuSec": 7.22,
+          "nmKiB": 367144,
+          "files": 25299,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/microsoft-authentication",
+          "exit": 0,
+          "wallMs": 1064,
+          "cpuSec": 1.78,
+          "nmKiB": 143420,
+          "files": 3504,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/notebook-renderers",
+          "exit": 0,
+          "wallMs": 597,
+          "cpuSec": 0.99,
+          "nmKiB": 26996,
+          "files": 2373,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/npm",
+          "exit": 0,
+          "wallMs": 325,
+          "cpuSec": 0.41,
+          "nmKiB": 5280,
+          "files": 503,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/php-language-features",
+          "exit": 0,
+          "wallMs": 248,
+          "cpuSec": 0.28,
+          "nmKiB": 2944,
+          "files": 162,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/references-view",
+          "exit": 0,
+          "wallMs": 240,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/search-result",
+          "exit": 0,
+          "wallMs": 246,
+          "cpuSec": 0.28,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/simple-browser",
+          "exit": 0,
+          "wallMs": 647,
+          "cpuSec": 0.98,
+          "nmKiB": 106808,
+          "files": 1503,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/tunnel-forwarding",
+          "exit": 0,
+          "wallMs": 239,
+          "cpuSec": 0.26,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/terminal-suggest",
+          "exit": 0,
+          "wallMs": 251,
+          "cpuSec": 0.29,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/typescript-language-features",
+          "exit": 0,
+          "wallMs": 639,
+          "cpuSec": 0.94,
+          "nmKiB": 107184,
+          "files": 1254,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-api-tests",
+          "exit": 0,
+          "wallMs": 289,
+          "cpuSec": 0.38,
+          "nmKiB": 5972,
+          "files": 430,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-colorize-tests",
+          "exit": 0,
+          "wallMs": 245,
+          "cpuSec": 0.28,
+          "nmKiB": 3104,
+          "files": 160,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-colorize-perf-tests",
+          "exit": 0,
+          "wallMs": 246,
+          "cpuSec": 0.28,
+          "nmKiB": 3104,
+          "files": 160,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-test-resolver",
+          "exit": 0,
+          "wallMs": 249,
+          "cpuSec": 0.28,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "remote",
+          "exit": 0,
+          "wallMs": 24172,
+          "cpuSec": 38.73,
+          "nmKiB": 487804,
+          "files": 5870,
+          "natives": 8
+        },
+        {
+          "dir": "remote/web",
+          "exit": 0,
+          "wallMs": 605,
+          "cpuSec": 1.03,
+          "nmKiB": 79684,
+          "files": 2003,
+          "natives": 0
+        },
+        {
+          "dir": "test/automation",
+          "exit": 0,
+          "wallMs": 378,
+          "cpuSec": 0.61,
+          "nmKiB": 10804,
+          "files": 1309,
+          "natives": 0
+        },
+        {
+          "dir": "test/integration/browser",
+          "exit": 0,
+          "wallMs": 267,
+          "cpuSec": 0.33,
+          "nmKiB": 3560,
+          "files": 267,
+          "natives": 0
+        },
+        {
+          "dir": "test/monaco",
+          "exit": 0,
+          "wallMs": 914,
+          "cpuSec": 2.03,
+          "nmKiB": 53652,
+          "files": 7392,
+          "natives": 0
+        },
+        {
+          "dir": "test/smoke",
+          "exit": 0,
+          "wallMs": 316,
+          "cpuSec": 0.46,
+          "nmKiB": 6092,
+          "files": 821,
+          "natives": 0
+        },
+        {
+          "dir": "test/mcp",
+          "exit": 0,
+          "wallMs": 714,
+          "cpuSec": 1.39,
+          "nmKiB": 28420,
+          "files": 4484,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-selfhost-import-aid",
+          "exit": 0,
+          "wallMs": 361,
+          "cpuSec": 0.37,
+          "nmKiB": 21648,
+          "files": 141,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-selfhost-test-provider",
+          "exit": 0,
+          "wallMs": 284,
+          "cpuSec": 0.35,
+          "nmKiB": 4240,
+          "files": 377,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-extras",
+          "exit": 0,
+          "wallMs": 215,
+          "cpuSec": 0.22,
+          "nmKiB": 0,
+          "files": 0,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-pr-pinger",
+          "exit": 0,
+          "wallMs": 365,
+          "cpuSec": 0.46,
+          "nmKiB": 16964,
+          "files": 350,
+          "natives": 0
+        }
+      ]
+    },
+    "worktree3": {
+      "wallSec": 101.77,
+      "cpuSec": 185.19,
+      "nmMiB": 5624.7,
+      "files": 242859,
+      "dfDeltaMiB": 5735.7,
+      "fails": 0,
+      "failSample": [],
+      "per": [
+        {
+          "dir": "root",
+          "exit": 0,
+          "wallMs": 35065,
+          "cpuSec": 71.32,
+          "nmKiB": 1454104,
+          "files": 45168,
+          "natives": 12
+        },
+        {
+          "dir": "build",
+          "exit": 0,
+          "wallMs": 3126,
+          "cpuSec": 6.52,
+          "nmKiB": 280704,
+          "files": 23091,
+          "natives": 0
+        },
+        {
+          "dir": "build/rspack",
+          "exit": 0,
+          "wallMs": 1128,
+          "cpuSec": 2.2,
+          "nmKiB": 87672,
+          "files": 6842,
+          "natives": 0
+        },
+        {
+          "dir": "build/vite",
+          "exit": 0,
+          "wallMs": 484,
+          "cpuSec": 0.69,
+          "nmKiB": 42436,
+          "files": 847,
+          "natives": 0
+        },
+        {
+          "dir": "extensions",
+          "exit": 0,
+          "wallMs": 417,
+          "cpuSec": 0.5,
+          "nmKiB": 36368,
+          "files": 348,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/configuration-editing",
+          "exit": 0,
+          "wallMs": 313,
+          "cpuSec": 0.41,
+          "nmKiB": 10248,
+          "files": 453,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/copilot",
+          "exit": 0,
+          "wallMs": 11334,
+          "cpuSec": 23.76,
+          "nmKiB": 1234544,
+          "files": 80133,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/css-language-features",
+          "exit": 0,
+          "wallMs": 434,
+          "cpuSec": 0.44,
+          "nmKiB": 6500,
+          "files": 571,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/css-language-features/server",
+          "exit": 0,
+          "wallMs": 309,
+          "cpuSec": 0.42,
+          "nmKiB": 7516,
+          "files": 456,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/debug-auto-launch",
+          "exit": 0,
+          "wallMs": 245,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/debug-server-ready",
+          "exit": 0,
+          "wallMs": 242,
+          "cpuSec": 0.26,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/emmet",
+          "exit": 0,
+          "wallMs": 1320,
+          "cpuSec": 2.33,
+          "nmKiB": 5972,
+          "files": 437,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/extension-editing",
+          "exit": 0,
+          "wallMs": 307,
+          "cpuSec": 0.37,
+          "nmKiB": 5812,
+          "files": 459,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/git",
+          "exit": 0,
+          "wallMs": 640,
+          "cpuSec": 0.91,
+          "nmKiB": 106452,
+          "files": 1265,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/git-base",
+          "exit": 0,
+          "wallMs": 240,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/github",
+          "exit": 0,
+          "wallMs": 852,
+          "cpuSec": 1.26,
+          "nmKiB": 139940,
+          "files": 1921,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/github-authentication",
+          "exit": 0,
+          "wallMs": 690,
+          "cpuSec": 0.98,
+          "nmKiB": 106316,
+          "files": 1422,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/grunt",
+          "exit": 0,
+          "wallMs": 242,
+          "cpuSec": 0.28,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/gulp",
+          "exit": 0,
+          "wallMs": 243,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/html-language-features",
+          "exit": 0,
+          "wallMs": 677,
+          "cpuSec": 1.02,
+          "nmKiB": 107568,
+          "files": 1420,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/html-language-features/server",
+          "exit": 0,
+          "wallMs": 286,
+          "cpuSec": 0.41,
+          "nmKiB": 8612,
+          "files": 508,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/ipynb",
+          "exit": 0,
+          "wallMs": 255,
+          "cpuSec": 0.32,
+          "nmKiB": 3664,
+          "files": 253,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/jake",
+          "exit": 0,
+          "wallMs": 242,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/json-language-features",
+          "exit": 0,
+          "wallMs": 889,
+          "cpuSec": 1.07,
+          "nmKiB": 107392,
+          "files": 1412,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/json-language-features/server",
+          "exit": 0,
+          "wallMs": 281,
+          "cpuSec": 0.39,
+          "nmKiB": 5788,
+          "files": 467,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/markdown-language-features",
+          "exit": 0,
+          "wallMs": 2152,
+          "cpuSec": 4.4,
+          "nmKiB": 273004,
+          "files": 13257,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/markdown-math",
+          "exit": 0,
+          "wallMs": 278,
+          "cpuSec": 0.33,
+          "nmKiB": 4588,
+          "files": 268,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/media-preview",
+          "exit": 0,
+          "wallMs": 598,
+          "cpuSec": 0.88,
+          "nmKiB": 104152,
+          "files": 1006,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/merge-conflict",
+          "exit": 0,
+          "wallMs": 589,
+          "cpuSec": 0.86,
+          "nmKiB": 103944,
+          "files": 986,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/mermaid-markdown-features",
+          "exit": 0,
+          "wallMs": 3277,
+          "cpuSec": 7.12,
+          "nmKiB": 367144,
+          "files": 25299,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/microsoft-authentication",
+          "exit": 0,
+          "wallMs": 920,
+          "cpuSec": 1.57,
+          "nmKiB": 143420,
+          "files": 3504,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/notebook-renderers",
+          "exit": 0,
+          "wallMs": 541,
+          "cpuSec": 0.96,
+          "nmKiB": 26996,
+          "files": 2373,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/npm",
+          "exit": 0,
+          "wallMs": 289,
+          "cpuSec": 0.39,
+          "nmKiB": 5280,
+          "files": 503,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/php-language-features",
+          "exit": 0,
+          "wallMs": 246,
+          "cpuSec": 0.27,
+          "nmKiB": 2944,
+          "files": 162,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/references-view",
+          "exit": 0,
+          "wallMs": 240,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/search-result",
+          "exit": 0,
+          "wallMs": 237,
+          "cpuSec": 0.26,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/simple-browser",
+          "exit": 0,
+          "wallMs": 636,
+          "cpuSec": 0.96,
+          "nmKiB": 106808,
+          "files": 1503,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/tunnel-forwarding",
+          "exit": 0,
+          "wallMs": 251,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/terminal-suggest",
+          "exit": 0,
+          "wallMs": 242,
+          "cpuSec": 0.27,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/typescript-language-features",
+          "exit": 0,
+          "wallMs": 611,
+          "cpuSec": 0.96,
+          "nmKiB": 107184,
+          "files": 1254,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-api-tests",
+          "exit": 0,
+          "wallMs": 289,
+          "cpuSec": 0.39,
+          "nmKiB": 5972,
+          "files": 430,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-colorize-tests",
+          "exit": 0,
+          "wallMs": 258,
+          "cpuSec": 0.29,
+          "nmKiB": 3104,
+          "files": 160,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-colorize-perf-tests",
+          "exit": 0,
+          "wallMs": 246,
+          "cpuSec": 0.28,
+          "nmKiB": 3104,
+          "files": 160,
+          "natives": 0
+        },
+        {
+          "dir": "extensions/vscode-test-resolver",
+          "exit": 0,
+          "wallMs": 262,
+          "cpuSec": 0.28,
+          "nmKiB": 2868,
+          "files": 137,
+          "natives": 0
+        },
+        {
+          "dir": "remote",
+          "exit": 0,
+          "wallMs": 24904,
+          "cpuSec": 39.99,
+          "nmKiB": 487816,
+          "files": 5870,
+          "natives": 8
+        },
+        {
+          "dir": "remote/web",
+          "exit": 0,
+          "wallMs": 655,
+          "cpuSec": 1.05,
+          "nmKiB": 79684,
+          "files": 2003,
+          "natives": 0
+        },
+        {
+          "dir": "test/automation",
+          "exit": 0,
+          "wallMs": 439,
+          "cpuSec": 0.66,
+          "nmKiB": 10804,
+          "files": 1309,
+          "natives": 0
+        },
+        {
+          "dir": "test/integration/browser",
+          "exit": 0,
+          "wallMs": 270,
+          "cpuSec": 0.33,
+          "nmKiB": 3560,
+          "files": 267,
+          "natives": 0
+        },
+        {
+          "dir": "test/monaco",
+          "exit": 0,
+          "wallMs": 960,
+          "cpuSec": 2.05,
+          "nmKiB": 53652,
+          "files": 7392,
+          "natives": 0
+        },
+        {
+          "dir": "test/smoke",
+          "exit": 0,
+          "wallMs": 340,
+          "cpuSec": 0.49,
+          "nmKiB": 6092,
+          "files": 821,
+          "natives": 0
+        },
+        {
+          "dir": "test/mcp",
+          "exit": 0,
+          "wallMs": 684,
+          "cpuSec": 1.4,
+          "nmKiB": 28420,
+          "files": 4484,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-selfhost-import-aid",
+          "exit": 0,
+          "wallMs": 297,
+          "cpuSec": 0.33,
+          "nmKiB": 21648,
+          "files": 141,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-selfhost-test-provider",
+          "exit": 0,
+          "wallMs": 274,
+          "cpuSec": 0.34,
+          "nmKiB": 4240,
+          "files": 377,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-extras",
+          "exit": 0,
+          "wallMs": 210,
+          "cpuSec": 0.21,
+          "nmKiB": 0,
+          "files": 0,
+          "natives": 0
+        },
+        {
+          "dir": ".vscode/extensions/vscode-pr-pinger",
+          "exit": 0,
+          "wallMs": 312,
+          "cpuSec": 0.39,
+          "nmKiB": 16964,
+          "files": 350,
+          "natives": 0
+        }
+      ]
+    }
+  },
+  "sharedNpmCacheKiB": 814580,
+  "sharedPnpmStoreKiB": 0,
+  "finishedAt": "2026-07-01T11:13:01.613Z"
+}

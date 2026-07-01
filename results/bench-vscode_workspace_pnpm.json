@@ -1,0 +1,52 @@
+{
+  "layout": "vscode_workspace_pnpm",
+  "pm": "pnpm",
+  "mode": "workspace",
+  "subset": "ALL",
+  "startedAt": "2026-07-01T11:36:18.199Z",
+  "scenarios": {
+    "cold": {
+      "wallSec": 38.75,
+      "cpuSec": 75.48,
+      "nmMiB": 3113.8,
+      "files": 178758,
+      "dfDeltaMiB": 138.2,
+      "fails": 0,
+      "failSample": [],
+      "per": []
+    },
+    "warm": {
+      "wallSec": 16.92,
+      "cpuSec": 36.12,
+      "nmMiB": 3113,
+      "files": 178336,
+      "dfDeltaMiB": null,
+      "fails": 0,
+      "failSample": [],
+      "per": []
+    },
+    "worktree2": {
+      "wallSec": 36.1,
+      "cpuSec": 75.72,
+      "nmMiB": 3113.8,
+      "files": 178758,
+      "dfDeltaMiB": 85.9,
+      "fails": 0,
+      "failSample": [],
+      "per": []
+    },
+    "worktree3": {
+      "wallSec": 43.34,
+      "cpuSec": 100,
+      "nmMiB": 3113.8,
+      "files": 178758,
+      "dfDeltaMiB": 126.9,
+      "fails": 0,
+      "failSample": [],
+      "per": []
+    }
+  },
+  "sharedNpmCacheKiB": 0,
+  "sharedPnpmStoreKiB": 4015900,
+  "finishedAt": "2026-07-01T11:41:33.598Z"
+}

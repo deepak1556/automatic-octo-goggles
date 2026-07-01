@@ -1,0 +1,10 @@
+{
+  "requestedNode": "25.17.0 (unavailable; latest 25.x used)",
+  "node": "v25.9.0",
+  "npm": "11.18.0",
+  "pnpm": "11.9.0",
+  "arch": "arm64",
+  "os": "macOS 26.6",
+  "cpu": "Apple M1",
+  "recordedAt": "2026-07-01T06:44:20Z"
+}

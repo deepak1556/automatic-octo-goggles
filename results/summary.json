@@ -1,0 +1,129 @@
+{
+  "toolchain": {
+    "requestedNode": "25.17.0 (unavailable; latest 25.x used)",
+    "node": "v25.9.0",
+    "npm": "11.18.0",
+    "pnpm": "11.9.0",
+    "arch": "arm64",
+    "os": "macOS 26.6",
+    "cpu": "Apple M1",
+    "recordedAt": "2026-07-01T06:44:20Z"
+  },
+  "lockfileValidation": {
+    "trees": 55,
+    "npmLockByteIdentical": "55/55",
+    "npmLockMismatches": [],
+    "pnpmDirectDep1to1": "55/55",
+    "pnpmDirectDepMismatches": [],
+    "pnpmVettedDedupDiffs": [
+      {
+        "tree": "extensions/copilot",
+        "diffs": [
+          "@opentelemetry/resources: npm=2.5.1 pnpm=2.8.0 (both vetted by VS Code)"
+        ]
+      },
+      {
+        "tree": "extensions/markdown-language-features",
+        "diffs": [
+          "vscode-languageserver-types: npm=3.17.2 pnpm=3.17.5 (both vetted by VS Code)"
+        ]
+      }
+    ],
+    "vscodeDeclaredNames": 2212,
+    "vscodeDeclaredVersions": 3069,
+    "pnpmInstallableEntries": 5045,
+    "pnpmOtherPlatformEntries": 327,
+    "pnpmResolverSupersetNameCount": 36,
+    "pnpmResolverSupersetSample": [
+      "@colors/colors",
+      "@humanfs/types",
+      "@socket.io/component-emitter",
+      "@types/cors",
+      "@types/long",
+      "base64id",
+      "buildcheck",
+      "connect",
+      "custom-event",
+      "date-format",
+      "di",
+      "dom-serialize",
+      "engine.io",
+      "engine.io-parser",
+      "ent",
+      "fd-slicer",
+      "jasmine-core",
+      "karma",
+      "karma-chrome-launcher",
+      "karma-firefox-launcher",
+      "karma-jasmine",
+      "karma-junit-reporter",
+      "karma-requirejs",
+      "karma-sourcemap-loader",
+      "log4js",
+      "qjobs",
+      "requirejs",
+      "rfdc",
+      "rolldown-vite",
+      "socket.io"
+    ],
+    "note": "Superset packages are transitive deps of VS Code direct deps that npm pruned (e.g. cpu-features<-ssh2, karma stack<-@vscode/test-web). pnpm import cannot add a direct dependency; the direct-dep 1:1 check proves no external package is introduced."
+  },
+  "matrix": [
+    {
+      "layout": "vscode_current_npm",
+      "pm": "npm",
+      "mode": "current",
+      "coldWallSec": 104.05,
+      "coldCpuSec": 191.56,
+      "warmWallSec": 15.03,
+      "nodeModulesMiB": 5626.2,
+      "files": 242859,
+      "worktreeDiskMiB": 5729,
+      "worktree2DfMiB": 5722.6,
+      "worktree3DfMiB": 5735.7,
+      "fails": 0
+    },
+    {
+      "layout": "vscode_current_pnpm",
+      "pm": "pnpm",
+      "mode": "current",
+      "coldWallSec": 47.98,
+      "coldCpuSec": 90.62,
+      "warmWallSec": 15.65,
+      "nodeModulesMiB": 5619.4,
+      "files": 254692,
+      "worktreeDiskMiB": 131,
+      "worktree2DfMiB": 111.5,
+      "worktree3DfMiB": 149.6,
+      "fails": 0
+    },
+    {
+      "layout": "vscode_workspace_npm",
+      "pm": "npm",
+      "mode": "workspace",
+      "coldWallSec": 71.6,
+      "coldCpuSec": 142.02,
+      "warmWallSec": 50.13,
+      "nodeModulesMiB": 3850.8,
+      "files": 180882,
+      "worktreeDiskMiB": 3890,
+      "worktree2DfMiB": 3890,
+      "worktree3DfMiB": -1616.7,
+      "fails": 0
+    },
+    {
+      "layout": "vscode_workspace_pnpm",
+      "pm": "pnpm",
+      "mode": "workspace",
+      "coldWallSec": 38.75,
+      "coldCpuSec": 75.48,
+      "warmWallSec": 16.92,
+      "nodeModulesMiB": 3113.8,
+      "files": 178758,
+      "worktreeDiskMiB": 106,
+      "worktree2DfMiB": 85.9,
+      "worktree3DfMiB": 126.9,
+      "fails": 0
+    }
+  ]
+}

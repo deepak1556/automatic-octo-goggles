@@ -1,0 +1,18 @@
+packages:
+  - "packages/*"
+onlyBuiltDependencies:
+  - "@parcel/watcher"
+  - "@vscode/deviceid"
+  - "@vscode/policy-watcher"
+  - "@vscode/spdlog"
+  - "@vscode/sqlite3"
+  - "@vscode/windows-mutex"
+  - "@vscode/windows-process-tree"
+  - "@vscode/windows-registry"
+  - "kerberos"
+  - "native-is-elevated"
+  - "native-keymap"
+  - "node-pty"
+  - "@vscode/vsce-sign"
+  - "spdlog"
+  - "@parcel/watcher-darwin-arm64"
